@@ -1,0 +1,5 @@
+Manifest-Version: 1.0
+Main-Class: org.example.LoginFrame
+Class-Path: flatlaf-intellij-themes-3.4.1.jar mssql-jdbc-12.6.1.jre11.ja
+ r flatlaf-3.4.1.jar
+
